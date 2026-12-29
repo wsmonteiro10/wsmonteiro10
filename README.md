@@ -1,31 +1,38 @@
-# 👨‍💻 Sou William Monteiro
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <img src="assets/banner-light.svg" alt="William Monteiro, Engenheiro de Software Sênior: backend, dados e integrações" width="100%">
+</picture>
 
-🚀 Engenheiro de Dados apaixonado por resolver problemas reais com dados e IA.  
-🐍 Especialista em Python, APIs com Flask/FastAPI e automações inteligentes com CrewAI e LangChain.  
-🤖 Explorando o poder de LLMs e IA generativa para criar soluções de impacto.  
-🔧 Backend robusto, pipelines de dados otimizados e foco em performance.  
-📈 Transformando dados brutos em decisões estratégicas.
+Projeto e opero sistemas distribuídos de ponta a ponta: arquitetura, código, banco de dados e produção. São cerca de 10 anos de experiência em varejo, farmácias, autopeças e logística.
 
-📫 E-Mail: monteiro.william4@gmail.com
- 
-📍 Baseado em Manaus - AM, Brasil 
+[LinkedIn](https://linkedin.com/in/william-monteiro-a511b841) · [E-mail](mailto:monteiro.william4@gmail.com)
 
----
+## Projeto em destaque
 
-## 🌐 Redes Sociais:
+**Plataforma de pedidos e entregas para uma rede de autopeças com 81 lojas em 6 estados.** Projeto freelancer, em produção, com arquitetura e desenvolvimento meus. O código é privado.
 
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/monteirosk)  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/william-monteiro-a511b841)  
-[![WhatsApp](https://img.shields.io/badge/WhatsApp-%2325D366.svg?logo=whatsapp&logoColor=white)](https://wa.me/5592985021028)  
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/arquitetura-dark.svg">
+  <img src="assets/arquitetura-light.svg" alt="Arquitetura: coletores leem os bancos de 81 lojas e gravam no PostgreSQL central; o painel envia comandos pelo RabbitMQ às transportadoras e consumidores devolvem os status à base" width="100%">
+</picture>
 
-<!-- Adicione mais redes sociais se quiser -->
+- **Coleta distribuída:** pedidos de todas as lojas reunidos em uma base central, com 10 réplicas por tipo de coletor.
+- **Transportadoras intercambiáveis:** um único contrato de comandos atende três empresas, cada uma em serviços independentes.
+- **Tolerância a falhas:** filas de retry e DLQ, eventos idempotentes e proteção contra status fora de ordem.
+- **Performance:** consulta de pedidos por vendedor reduzida de 2.584 ms para 6,7 ms, em uma base com mais de 700 mil pedidos.
+- **Qualidade:** mais de 300 testes automatizados.
 
----
+**Em projeto:** decisor com IA para escolher a transportadora a partir das cotações de preço e prazo.
 
-## 💻 Tech Stack:
+## Código aberto
 
-![Python](https://img.shields.io/badge/python-%233776AB.svg?style=for-the-badge&logo=python&logoColor=white)  ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)  ![FastAPI](https://img.shields.io/badge/fastapi-%23005571.svg?style=for-the-badge&logo=fastapi&logoColor=white)  ![CrewAI](https://img.shields.io/badge/CrewAI-000000?style=for-the-badge&logoColor=white)  ![LangChain](https://img.shields.io/badge/LangChain-%233b82f6.svg?style=for-the-badge&logoColor=white)  ![PostgreSQL](https://img.shields.io/badge/postgresql-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)  ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)  ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white)  ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white)  ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)  
+- [etl_inteligente](https://github.com/wsmonteiro10/etl_inteligente): ETL em Python e Streamlit que usa um LLM para detectar delimitador, colunas e tipos de um arquivo e gerar a tabela.
 
----
+## Tecnologias
 
-
+| Área | Ferramentas |
+|---|---|
+| Backend | Python, FastAPI, SQLAlchemy, Go, PHP |
+| Dados | PostgreSQL, Redis, Apache Airflow, Pandas |
+| Mensageria e infraestrutura | RabbitMQ, Docker, AWS, GCP, Linux |
+| IA aplicada | LangChain, CrewAI, OpenAI, DeepSeek |
